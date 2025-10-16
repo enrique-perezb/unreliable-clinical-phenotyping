@@ -6,6 +6,10 @@ Only ABIDE II data is publicly available to replicate results.
 
 Instructions to run code:
 
+- Resting State fMRI Analysis
+  - Prepare the list of subject for analysis (`abide2_participants.csv`). Ensure all subject data are stored in the BIDS format. 
+  - Time series Extraction from the preprocessed BOLD data (in `.nii.gz` format) and connectivity matrix computation: run this [notebook](https://github.com/enrique-perezb/unreliable-clinical-phenotyping/blob/main/rsfmri_analysis/rsfmri_TS_connectivityMatrix.ipynb)
+
 Fig. 1: 
 Fig. 2: 
 Fig. 3: 
