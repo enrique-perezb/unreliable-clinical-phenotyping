@@ -21,9 +21,11 @@ Only ABIDE II data is publicly available to replicate results. The available dat
 
 **Genetics Analysis**
   - Correlations of ASD PRS features with phenotype measures (Fig. 4): Data unavailable. Run [notebook](https://github.com/enrique-perezb/unreliable-clinical-phenotyping/blob/main/genetics_analysis/genetics_analysis_binary.ipynb)
+  - SSC/ACE genotype preprocessing and ASD PRS pipeline with QC and LD-clumping. Run [script](https://github.com/enrique-perezb/unreliable-clinical-phenotyping/blob/main/genetics_analysis/PRS_SSC_ACE.sh)
 
 **Structural MRI Analysis**
   - Correlations of structural MRI features with phenotype measures (Fig. 5): run [notebook](https://github.com/enrique-perezb/unreliable-clinical-phenotyping/blob/main/struct_mri_analysis/structural_mri_analysis.ipynb)
+  - 
 
 **Resting State fMRI Analysis**
   - Prepare the list of subject for analysis (`abide2_participants.csv`). Ensure all subject data are stored in the BIDS format. 
