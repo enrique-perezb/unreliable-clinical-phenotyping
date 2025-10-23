@@ -25,7 +25,7 @@ Only ABIDE II data is publicly available to replicate results. The available dat
 
 **Structural MRI Analysis**
   - Correlations of structural MRI features with phenotype measures (Fig. 5): run [notebook](https://github.com/enrique-perezb/unreliable-clinical-phenotyping/blob/main/struct_mri_analysis/structural_mri_analysis.ipynb)
-  - 
+  - FastSurfer GPU processing of ABIDE II data for creating phenotype measures from structural MRI: see [sMRI_phenotype_extraction.py](https://github.com/enrique-perezb/unreliable-clinical-phenotyping/blob/main/struct_mri_analysis/sMRI_phenotype_extraction.py)
 
 **Resting State fMRI Analysis**
   - Prepare the list of subject for analysis (`abide2_participants.csv`). Ensure all subject data are stored in the BIDS format. 
